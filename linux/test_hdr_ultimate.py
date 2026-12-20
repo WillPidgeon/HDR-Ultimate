@@ -1,3 +1,9 @@
+# Copyright (c) 2026 William Pidgeon
+# SPDX-License-Identifier: GPL-3.0-only
+# Part of HDR Ultimate: https://github.com/WillPidgeon/HDR-Ultimate
+# Licensed under the GNU General Public License v3.0, see the LICENSE file.
+# If you distribute a modified version, keep this notice and state that you changed it.
+
 """Tests for the parts that don't need a Linux desktop. Run: python -m unittest test_hdr_ultimate"""
 import unittest
 

@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 William Pidgeon
+# SPDX-License-Identifier: GPL-3.0-only
+# Part of HDR Ultimate: https://github.com/WillPidgeon/HDR-Ultimate
+# Licensed under the GNU General Public License v3.0, see the LICENSE file.
+# If you distribute a modified version, keep this notice and state that you changed it.
 """HDR Ultimate for Linux: per-monitor HDR control for KDE Plasma and GNOME on Wayland.
 
 Usage:

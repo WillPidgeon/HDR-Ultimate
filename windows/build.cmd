@@ -1,4 +1,9 @@
 @echo off
+rem Copyright (c) 2026 William Pidgeon
+rem SPDX-License-Identifier: GPL-3.0-only
+rem Part of HDR Ultimate: https://github.com/WillPidgeon/HDR-Ultimate
+rem Licensed under the GNU General Public License v3.0, see the LICENSE file.
+rem If you distribute a modified version, keep this notice and state that you changed it.
 rem Builds HDR Ultimate with the C# compiler built into Windows (.NET Framework 4.x).
 rem   build.cmd            release   HDRUltimate.exe
 rem   build.cmd dev        dev       builds\Dev\HDRUltimate-Dev-<version>.exe (console log, Dev tab with event triggers);

@@ -1,5 +1,10 @@
 // HDR Ultimate - per-monitor HDR hotkeys for Windows 10/11.
 // Build: build.cmd (uses the C# compiler that ships with Windows, no SDK needed)
+// Copyright (c) 2026 William Pidgeon
+// SPDX-License-Identifier: GPL-3.0-only
+// Part of HDR Ultimate: https://github.com/WillPidgeon/HDR-Ultimate
+// Licensed under the GNU General Public License v3.0, see the LICENSE file.
+// If you distribute a modified version, keep this notice and state that you changed it.
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;

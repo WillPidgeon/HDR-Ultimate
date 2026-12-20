@@ -76,6 +76,17 @@ HDR Ultimate is free software, licensed under the [GNU General Public License v3
 
 Copyright (c) 2026 William Pidgeon
 
+### Forks and modified versions
+
+Forks are welcome. If you share a modified version, the GPL asks you to:
+
+- keep this copyright notice and the LICENSE file
+- say clearly that it's a modified version of HDR Ultimate, link back to this repository, and say what you changed and when
+- release your version's source code under the GPL
+- include the LICENSE file (and the font's OFL.txt) with any builds you hand out
+
+Please also give your version its own name and settings folder, so people don't mix it up with the official HDR Ultimate releases.
+
 ## Credits
 
-The interface uses the [Orbitron](https://fonts.google.com/specimen/Orbitron) font, licensed under the SIL Open Font License.
+The interface uses the [Orbitron](https://github.com/theleagueof/orbitron) font, Copyright 2018 The Orbitron Project Authors, licensed under the [SIL Open Font License 1.1](windows/OFL.txt). A copy of the license sits next to each copy of the font (`windows/OFL.txt`, `linux/OFL.txt`).
